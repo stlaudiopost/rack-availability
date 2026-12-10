@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-10T14:13-06:00",
+  "booking_days": 21,
+  "racks": {
+    "small": {
+      "name": "Small Rack",
+      "next": {
+        "start": "2027-01-15",
+        "end": "2027-02-04",
+        "free": 7
+      }
+    },
+    "full": {
+      "name": "Full Rack",
+      "next": {
+        "start": "2027-01-15",
+        "end": "2027-02-04",
+        "free": 9
+      }
+    }
+  }
+}
